@@ -39,9 +39,6 @@ The model achieved an outstanding **Accuracy of 97.06%**.
 | **Recall (Sensitivity)** | 69% (True positive identification) |
 | **F1-Score** | 0.80 (Balanced screening) |
 
-### 🖼️ Feature Importance Visualization
-![Feature Importance](feature_importance.png)
-
 ---
 
 ## 🚀 Practical Simulation & Deployment
