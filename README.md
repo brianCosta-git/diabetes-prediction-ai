@@ -1,42 +1,53 @@
-🏥 Diabetes Risk Prediction using Machine Learning
-📝 Project Overview
-This project focuses on developing a predictive model to assess the likelihood of diabetes in patients based on demographic data and clinical biomarkers. As a professional with a background in Pharmacy and Health Sciences, this study bridges the gap between clinical knowledge and Data Engineering to create an efficient screening tool.
+# 🏥 Diabetes Risk Prediction AI
+### Bridging Clinical Expertise with Machine Learning 💊💻
 
-The model analyzes key factors such as HbA1c levels, blood glucose, and BMI to provide a rapid risk assessment, which can be invaluable for pharmaceutical triage and early clinical intervention.
+---
 
-🛠️ Technologies & Algorithms
-Language: Python
+## 📝 Project Overview
+This project focuses on developing a predictive model to assess the likelihood of diabetes in patients based on demographic data and clinical biomarkers. As a professional with a background in **Pharmacy** and **Software Engineering**, this study bridges the gap between clinical knowledge and Data Engineering to create an efficient screening tool.
 
-Libraries: Pandas, Scikit-Learn, Seaborn, Matplotlib.
+The model analyzes key factors such as **HbA1c levels**, **Blood Glucose**, and **BMI** to provide a rapid risk assessment, invaluable for pharmaceutical triage and early clinical intervention.
 
-Model: Random Forest Classifier
+---
 
-Why Random Forest? This "ensemble" learning method was chosen for its robustness and ability to handle both categorical and numerical data effectively. By combining 100 different decision trees, the model reduces the risk of overfitting and provides a more reliable prediction compared to a single tree.
+## 🛠️ Technologies & Algorithms
 
-📊 Dataset Insights
-The dataset used (from the CDC/BRFSS sources) includes 100,000 records with features such as:
+*   **Language:** Python
+*   **Libraries:** `Pandas`, `Scikit-Learn`, `Seaborn`, `Matplotlib`
+*   **Model:** **Random Forest Classifier**
 
-Clinical Markers: HbA1c level, Blood Glucose, Hypertension, Heart Disease.
+> **Why Random Forest?** This "ensemble" learning method was chosen for its robustness and ability to handle both categorical and numerical data effectively. By combining 100 different decision trees, the model reduces the risk of overfitting and provides a more reliable prediction compared to a single tree.
 
-Demographics: Age, Gender, BMI.
+---
 
-Lifestyle Factors: Smoking History.
+## 📊 Dataset Insights
+The dataset used (from the CDC/BRFSS sources) includes **100,000 records** with features such as:
 
-📈 Performance Results
-The model achieved an outstanding Accuracy of 97.06%.
+*   **Clinical Markers:** HbA1c level, Blood Glucose, Hypertension, Heart Disease.
+*   **Demographics:** Age, Gender, BMI.
+*   **Lifestyle Factors:** Smoking History.
 
-Key Metrics:
-Precision: 95% for positive diabetes detection.
+---
 
-Recall (Sensitivity): 69% for the diabetes class, indicating a strong ability to identify true positive cases in a clinical setting.
+## 📈 Performance Results
 
-F1-Score: 0.80, showing a solid balance between precision and recall for high-risk patients.
+The model achieved an outstanding **Accuracy of 97.06%**.
 
-🚀 Practical Simulation & Deployment
-A core feature of this repository is the Diagnostic Simulation Function. This allows a user to input a new patient's data and receive:
+| Metric | Score |
+| :--- | :--- |
+| **Precision** | 95% (Positive diabetes detection) |
+| **Recall (Sensitivity)** | 69% (True positive identification) |
+| **F1-Score** | 0.80 (Balanced screening) |
 
-A Binary Prediction (Diabetes Risk Detected vs. Low Risk).
+### 🖼️ Feature Importance Visualization
+![Feature Importance](feature_importance.png)
 
-A Probability Score (The model's confidence percentage).
+---
+
+## 🚀 Practical Simulation & Deployment
+A core feature of this repository is the **Diagnostic Simulation Function**. This allows a user to input a new patient's data and receive:
+
+1.  **A Binary Prediction:** (Diabetes Risk Detected vs. Low Risk)
+2.  **A Probability Score:** (The model's confidence percentage)
 
 This functionality demonstrates the practical utility of the code for real-world health screening applications.
